@@ -1,0 +1,7 @@
+[
+  {
+    "Id": "StopTarget",
+    "Arn": "arn:aws:lambda:eu-north-1:128529977749:function:InstanceScheduler",
+    "Input": "{\"action\":\"stop\"}"
+  }
+]
